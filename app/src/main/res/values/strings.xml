@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data Mahasiswa</string>
+    <string name="title_main">Daftar Mahasiswa</string>
+    <string name="title_input">Tambah Data Mahasiswa</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="hint_nim">NIM</string>
+    <string name="hint_nama">Nama Lengkap</string>
+    <string name="hint_jurusan">Jurusan</string>
+    <string name="hint_angkatan">Tahun Angkatan</string>
+    <string name="hint_email">Email</string>
+    <string name="empty_state">Belum ada data mahasiswa.\nTekan + untuk menambahkan.</string>
+    <string name="success_save">Data berhasil disimpan!</string>
+    <string name="error_save">Gagal menyimpan data!</string>
+</resources>

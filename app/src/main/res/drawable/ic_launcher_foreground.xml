@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Graduation cap — icon mahasiswa -->
+    <!-- Topi datar (brim) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L20,46 L54,62 L88,46 Z" />
+
+    <!-- Topi atas (cap body) -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M42,52 L42,70 Q54,78 66,70 L66,52 L54,58 Z" />
+
+    <!-- Tali (tassel) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M88,46 L88,64" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,64 Q88,70 92,64 L92,68 Q88,74 84,68 Z" />
+
+</vector>
